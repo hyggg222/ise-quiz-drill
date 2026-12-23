@@ -60,6 +60,6 @@
     "yaml": "^2.9.1"
   },
   "overrides": {
-    "postcss-selector-parser": "^7.1.6"
+    "postcss-selector-parser": "^7.2.1"
   }
 }
